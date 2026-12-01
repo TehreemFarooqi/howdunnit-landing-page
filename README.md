@@ -26,6 +26,6 @@ The form uses a hidden honeypot, validates addresses, and avoids adding the same
 
 This site is published with GitHub Pages at <https://howdunnit.com/>.
 
-## License
+## Licence
 
 MIT. See [LICENSE](LICENSE).
