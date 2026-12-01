@@ -1,6 +1,6 @@
 # howdunnit | landing page
 
-The static landing page for Howdunnit, a free, open-source, local-first Windows meeting sidekick for developers.
+The static landing page for Howdunnit, an open-source meeting sidekick for Windows that brings your code, Git history and Claude Code conversations together.
 
 ## Preview
 

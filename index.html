@@ -5,29 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="You dunnit. Now for the how. Howdunnit brings project context into meetings in a floating meeting bar."
+      content="You dunnit. Now for the how. Howdunnit is an open-source meeting sidekick that brings your code, Git history and Claude Code conversations together, and answers questions about your project with sources in seconds."
     />
     <meta name="theme-color" content="#1c1e20" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Howdunnit | You dunnit. Now for the how." />
     <meta
       property="og:description"
-      content="Howdunnit brings project context into meetings in a floating meeting bar."
+      content="An open-source meeting sidekick that brings your code, Git history and Claude Code conversations together. Answers with sources in seconds, in a floating overlay."
     />
     <meta property="og:url" content="https://howdunnit.com/" />
-    <meta property="og:image" content="https://howdunnit.com/assets/howdunnit-social-preview-v2.png" />
-    <meta property="og:image:secure_url" content="https://howdunnit.com/assets/howdunnit-social-preview-v2.png" />
+    <meta property="og:image" content="https://howdunnit.com/assets/howdunnit-social-card.png" />
+    <meta property="og:image:secure_url" content="https://howdunnit.com/assets/howdunnit-social-card.png" />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="3000" />
-    <meta property="og:image:height" content="1576" />
-    <meta property="og:image:alt" content="Howdunnit meeting bar connects a technical question to its project evidence." />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:image:alt" content="Howdunnit, You dunnit. Now for the how. Beside the tagline, the question &quot;Why did we move off Redis?&quot; answered in 3.6 seconds." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Howdunnit | You dunnit. Now for the how." />
     <meta
       name="twitter:description"
-      content="Your project context, ready in a floating meeting bar."
+      content="An open-source meeting sidekick for your code, Git history and Claude Code conversations. Answers with sources in seconds."
     />
-    <meta name="twitter:image" content="https://howdunnit.com/assets/howdunnit-social-preview-v2.png" />
+    <meta name="twitter:image" content="https://howdunnit.com/assets/howdunnit-social-card.png" />
+    <meta name="twitter:image:alt" content="Howdunnit, You dunnit. Now for the how. Beside the tagline, the question &quot;Why did we move off Redis?&quot; answered in 3.6 seconds." />
     <title>Howdunnit | You dunnit. Now for the how.</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="icon" type="image/png" href="./assets/howdunnit-icon.png" />
@@ -43,7 +44,7 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="howdunnit home">
+      <a class="brand" href="#top" aria-label="Howdunnit home">
         <img src="./assets/howdunnit-icon.png" alt="" width="40" height="40" />
         <span>howdunnit</span>
       </a>
@@ -59,12 +60,14 @@
           <h1 id="hero-title">You dunnit. Now for the how.</h1>
           <div class="hero-description">
             <p>
-              Your team wants you shipping at AI speed. Then comes “quick question”, and
-              suddenly you’re expected to remember every implementation detail.
+              Every codebase has a story: how things work, why decisions were made, what changed
+              along the way. When you’re building at AI speed, there’s a lot to keep track of.
             </p>
             <p>
-              Howdunnit reads your code, Git history and Claude Code sessions ahead of time to help you
-              answer during meetings. Answers appear in a floating meeting bar.
+              Howdunnit is an open-source meeting sidekick that brings your code, Git history and
+              Claude Code conversations together. It builds its understanding beforehand, so answers
+              arrive with sources in seconds. Read them in a floating overlay without leaving the
+              conversation.
             </p>
           </div>
           <div class="hero-actions">
@@ -77,7 +80,7 @@
               <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 3v10M3 8l5 5 5-5" /></svg>
             </a>
           </div>
-          <p class="hero-facts">Free &amp; open source <span aria-hidden="true">·</span> 0.1.0, first public release for Windows</p>
+          <p class="hero-facts">Free and open source <span aria-hidden="true">·</span> First public release for Windows, coming soon</p>
         </div>
 
         <div class="hero-demo" aria-label="A meeting question answered in Howdunnit's meeting bar">
@@ -104,10 +107,10 @@
                 intermittent logouts. Refresh now runs in the backend so those requests
                 can be coordinated.”
               </p>
-              <div class="overlay-sources" aria-label="Supporting evidence">
-                <span><b>Code</b> session refresh handler</span>
-                <span><b>Commit</b> move refresh to backend</span>
-                <span class="source-conversation"><b>Claude Code</b> debugging multi-tab logouts</span>
+              <div class="overlay-sources" aria-label="Sources">
+                <span><b>Code</b> server/session/refresh.ts</span>
+                <span><b>Code</b> server/session/refresh-lock.ts</span>
+                <span class="source-conversation"><b>Code</b> web/src/auth/session-client.ts</span>
               </div>
             </div>
           </div>
@@ -117,11 +120,12 @@
       <section class="problem" id="problem" aria-labelledby="problem-title">
         <div class="section-shell">
           <div class="problem-intro">
-            <h2 id="problem-title">The code tells you what changed.<br />The conversation tells you why.</h2>
+            <h2 id="problem-title">The code shows how it works.<br />The history shows why.</h2>
             <p>
               There was the first approach. Then the fix. Then the fix for the fix.
-              Howdunnit brings your code and Claude Code sessions together, so
-              you can explain how you got here without digging through old chats mid-meeting.
+              Howdunnit reads your code, Git history and Claude Code conversations side by side,
+              so you can explain how you got here in a client demo, an architecture review, a sprint
+              review or a project handover, without digging through old chats on the call.
             </p>
           </div>
 
@@ -174,21 +178,21 @@
         <div class="workbench">
           <div class="stage-tabs" role="tablist" aria-label="How Howdunnit works">
             <button id="tab-connect" class="stage-tab" role="tab" aria-selected="true" aria-controls="panel-connect" tabindex="0">
-              <span class="tab-title">Connect your project</span>
+              <span class="tab-title">Connect a project</span>
             </button>
             <button id="tab-understand" class="stage-tab" role="tab" aria-selected="false" aria-controls="panel-understand" tabindex="-1">
-              <span class="tab-title">Get the context</span>
+              <span class="tab-title">Prepare it once</span>
             </button>
             <button id="tab-answer" class="stage-tab" role="tab" aria-selected="false" aria-controls="panel-answer" tabindex="-1">
-              <span class="tab-title">Keep up with the meeting</span>
+              <span class="tab-title">Ask during the call</span>
             </button>
           </div>
 
           <div class="stage-panels">
             <div class="stage-panel" id="panel-connect" role="tabpanel" aria-labelledby="tab-connect" tabindex="0">
               <div class="stage-copy">
-                <h3>Connect your project</h3>
-                <p>Choose a local project folder. Howdunnit indexes its code, Git history and Claude Code sessions.</p>
+                <h3>Connect a project</h3>
+                <p>Choose a project folder. Howdunnit works from its code, Git history and Claude Code conversations, and keeps the project index on your PC. Connecting sends nothing anywhere.</p>
               </div>
               <div class="stage-art connect-art" role="img" aria-label="A project directory, Git changes and Claude Code conversations feed the local project index">
                 <div class="source-material">
@@ -210,10 +214,10 @@
 
             <div class="stage-panel" id="panel-understand" role="tabpanel" aria-labelledby="tab-understand" tabindex="0" hidden>
               <div class="stage-copy">
-                <h3>Get the context</h3>
-                <p>Howdunnit writes project notes ahead of time, with decisions drawn from the worker’s Git changes and Claude Code sessions, so an answer can explain the retry logic.</p>
+                <h3>Prepare it once</h3>
+                <p>Howdunnit does its reading up front, not at question time. Using your AI provider, it writes project notes, a page for each thing the system does, and keeps them on your PC. When the code changes, press Catch up on changes to bring them up to date. On 61 typed questions about two real projects, the notes alone gave 48 correct answers and 59 correct or partly correct.</p>
               </div>
-              <div class="stage-art context-art" role="img" aria-label="Implementation, a Git change and a Claude Code explanation combine into a sourced answer">
+              <div class="stage-art context-art" role="img" aria-label="Implementation, a Git change and a Claude Code explanation combine into a project note">
                 <div class="context-sources">
                   <div><span>Code</span><b>email-worker.ts · max retries: 3</b></div>
                   <div><span>Commit</span><b>move failed jobs to dead-letter queue</b></div>
@@ -221,7 +225,7 @@
                 </div>
                 <svg class="context-arrow" viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h28m-8-8 8 8-8 8" /></svg>
                 <div class="context-result">
-                  <span>WITH SOURCES</span>
+                  <span>PROJECT NOTE</span>
                   <b>After three failed attempts, the worker moves the job to the dead-letter queue for review.</b>
                 </div>
               </div>
@@ -229,8 +233,8 @@
 
             <div class="stage-panel" id="panel-answer" role="tabpanel" aria-labelledby="tab-answer" tabindex="0" hidden>
               <div class="stage-copy">
-                <h3>Keep up with the meeting</h3>
-                <p>Someone on the call asks a technical question. Howdunnit hears it, or you press Answer, and shows the answer in a floating meeting bar, with sources you can check. The microphone, automatic answers and hiding the bar from screen shares are all off until you turn them on.</p>
+                <h3>Ask during the call</h3>
+                <p>Start a meeting from a prepared project. Press Answer, type a question, or turn on auto-answer to pick up questions from the conversation. The answer and its source files appear in a floating meeting bar; in the recorded demos, answers start in 3 to 4 seconds. In recordings of 8 real meetings, Howdunnit picked up 113 of 122 questions people asked.</p>
               </div>
               <div class="stage-art meeting-art" role="img" aria-label="A meeting question is answered with project sources in Howdunnit's floating meeting bar">
                 <div class="meeting-question-mini">
@@ -240,9 +244,9 @@
                 <div class="meeting-answer-mini">
                   <div class="mini-titlebar"><img src="./assets/howdunnit-icon.png" alt="" width="22" height="22" /> howdunnit · Meeting bar</div>
                   <b>After three failed attempts, the worker moves the job to the dead-letter queue for review.</b>
-                  <span>Code · email-worker.ts · max retries: 3</span>
-                  <span>Commit · move failed jobs to dead-letter queue</span>
-                  <span>Claude Code · retry-limit discussion</span>
+                  <span>Code · src/workers/email-worker.ts</span>
+                  <span>Code · src/queue/dead-letter.ts</span>
+                  <span>Code · src/queue/retry-policy.ts</span>
                 </div>
               </div>
             </div>
@@ -255,10 +259,11 @@
           <div class="privacy-layout">
             <div class="privacy-copy">
               <h2 id="privacy-title">Your project. Your machine. Your call.</h2>
-              <p>Bring your own keys. Anthropic is the default; OpenAI, Google Gemini, Ollama or an OpenAI-compatible endpoint also work. Deepgram transcribes live meetings. No Howdunnit account required.</p>
-              <p>Free, open-source software. Your AI and transcription providers may charge for usage.</p>
+              <p>Howdunnit has no account, telemetry or backend of its own. The project index and project notes stay on your PC. Bring your own keys: Anthropic by default, or OpenAI, Google Gemini, Ollama or an OpenAI-compatible endpoint. Deepgram transcribes live meetings.</p>
+              <p>It’s free and open source under the MIT licence. You pay your AI and transcription providers directly for what you use.</p>
+              <p>The microphone, auto-answer and hiding the meeting bar from screen shares all start off. Turn on what you need, and tell people when a call is being transcribed.</p>
             </div>
-            <div class="privacy-boundary" role="group" aria-label="Data flow: project code and available history stay in a local index on your PC; project notes, redacted history excerpts and questions go to your AI provider; meeting audio goes to Deepgram while listening">
+            <div class="privacy-boundary" role="group" aria-label="Data flow: your project and its history are indexed on your PC; redacted code and history go to your AI provider when you prepare, and project notes with your question when you ask; meeting audio goes to Deepgram while listening">
               <div class="boundary-flow">
                 <div class="pc-boundary">
                   <div class="pc-heading">
@@ -272,7 +277,7 @@
                 <svg class="outbound-arrow arrow-ai" aria-hidden="true" viewBox="0 0 40 24"><path d="M2 12h32m-8-8 8 8-8 8" /></svg>
                 <div class="provider-box provider-ai">
                   <b>Your AI provider</b>
-                  <span>Project notes, redacted history + your question</span>
+                  <span>Redacted code + history when you prepare; project notes + your question when you ask</span>
                 </div>
                 <svg class="outbound-arrow arrow-audio" aria-hidden="true" viewBox="0 0 40 24"><path d="M2 12h32m-8-8 8 8-8 8" /></svg>
                 <div class="provider-box provider-transcription">
@@ -289,7 +294,7 @@
       <section class="signup-section section-shell" id="early-access" aria-labelledby="signup-title">
         <div class="signup-copy">
           <h2 id="signup-title">Howdunnit is nearly ready.</h2>
-          <p>Leave your email and we’ll let you know when 0.1.0, the first public release for Windows, is out.</p>
+          <p>Leave your email and we’ll tell you when the first public release for Windows 10 and 11 is out.</p>
           <span>Launch notifications only. No newsletter or automated emails.</span>
         </div>
         <div class="signup-form-area">
@@ -340,7 +345,7 @@
         <img src="./assets/howdunnit-icon.png" alt="" width="32" height="32" />
         <span>howdunnit</span>
       </a>
-      <span class="footer-license">Free · MIT licensed</span>
+      <span class="footer-license">Free and open source · MIT</span>
     </footer>
   </body>
 </html>
