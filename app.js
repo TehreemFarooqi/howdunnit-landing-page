@@ -60,7 +60,7 @@ if (signupForm) {
     submitButton.disabled = false;
     if (success) {
       showSignupStatus(
-        "You're on the list. We'll email you when Howdunnit launches.",
+        "You're on the list. We'll email you about new releases.",
         "success",
       );
     } else {

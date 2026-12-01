@@ -999,6 +999,9 @@ h3 {
 .footer-brand { gap: 9px; font-size: 19px; }
 .footer-brand img { border-radius: 8px; }
 .footer-license { color: var(--muted); font-size: 14px; }
+.footer-links { display: flex; gap: 18px; margin-left: auto; font-size: 14px; }
+.footer-links a { color: var(--muted); text-decoration: none; }
+.footer-links a:hover, .footer-links a:focus-visible { color: var(--ink); text-decoration: underline; }
 
 @media (min-width: 1440px) {
   .site-footer { padding-inline: max(var(--page-gutter), calc((100vw - var(--page-width)) / 2)); }
