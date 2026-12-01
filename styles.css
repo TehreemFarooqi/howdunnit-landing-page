@@ -1195,11 +1195,11 @@ h3 {
   .excerpt-note { font-size: 14px; }
 
   .evidence-connector {
-    width: 28px;
-    height: 27px;
-    margin-left: 20px;
+    width: 80px;
+    height: 30px;
+    margin: 18px auto;
     transform: rotate(90deg);
-    transform-origin: left center;
+    transform-origin: center;
   }
 
   .evidence-explanation {
